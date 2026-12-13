@@ -14,5 +14,5 @@ We evaluate VIC-HTN on **RIVET**, a benchmark of 4,300 episodes grounded in real
 
 We will release the following artifacts under a permissive license:
 
-- [ ] VIC-HTN compiler, protocol registry, and deterministic symbolic envelope
+- [ ] VIC-HTN source code
 - [ ] RIVET benchmark corpus (4,300 replay-verified episodes and 12,900 NL variants)

@@ -16,4 +16,3 @@ We will release the following artifacts under a permissive license:
 
 - [ ] VIC-HTN compiler, protocol registry, and deterministic symbolic envelope
 - [ ] RIVET benchmark corpus (4,300 replay-verified episodes and 12,900 NL variants)
-- [ ] Pinned state caches, evaluation harness, and reproduction scripts
